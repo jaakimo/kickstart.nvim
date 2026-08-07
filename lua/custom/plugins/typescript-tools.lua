@@ -1,5 +1,1 @@
--- vim.pack.add{GH 'pmizio/typescript-tools.nvim'}
--- return {
---   'pmizio/typescript-tools.nvim',
---   {},
--- }
+vim.pack.add { GH 'pmizio/typescript-tools.nvim' }
