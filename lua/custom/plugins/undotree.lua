@@ -1,7 +1,5 @@
-vim.keymap.set('n', '<leader>uu', '<cmd>UndotreeToggle<CR>', {
-  expr = true,
+vim.keymap.set('n', '<leader>U', '<Cmd>UndotreeToggle<CR>', {
   replace_keycodes = false,
+  desc = 'UndoTree'
 })
-return {
-  'mbbill/undotree',
-}
+vim.pack.add { GH 'mbbill/undotree' }

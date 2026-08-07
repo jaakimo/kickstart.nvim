@@ -37,7 +37,7 @@ vim.keymap.set('i', '<C-c>', '<Esc>')
 vim.keymap.set('x', '<leader>p', [["_dP]])
 vim.keymap.set('v', 'J', ":m '>+1<CR>gv=gv")
 vim.keymap.set('v', 'K', ":m '<-2<CR>gv=gv")
-
+vim.api.nvim_create_user_command('W', 'write', {})
 -- harpoon
 --
 -- local harpoon = require 'harpoon'
@@ -69,6 +69,11 @@ vim.keymap.set('v', 'K', ":m '<-2<CR>gv=gv")
 --   harpoon:list():next()
 -- end)
 
+vim.keymap.set('n', '<leader>R', '', { desc = '[R]EST .http requests with rest-nvim' })
+vim.keymap.set('n', '<leader>Ro', '<cmd>Rest open <CR>', { desc = 'Open result pane' })
+
+vim.keymap.set('n', '<leader>Rr', '<cmd>Rest run <CR>', { desc = 'Run http request' })
+vim.keymap.set('n', '<leader>RR', '<cmd>Rest run <CR>', { desc = 'Open result pane' })
 -- run test file
 vim.keymap.set('n', '<leader>tt', function()
   require('neotest').run.run(vim.fn.expand '%')
