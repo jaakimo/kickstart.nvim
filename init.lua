@@ -975,3 +975,15 @@ end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
+
+vim.api.nvim_create_autocmd("VimEnter", {
+callback = function()
+io.stdout:write("\027[>1u")
+end,
+})
+
+vim.api.nvim_create_autocmd("VimLeavePre", {
+callback = function()
+io.stdout:write("\027[<1u")
+end,
+})
