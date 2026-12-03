@@ -972,6 +972,7 @@ do
   require 'custom.remap'
   require 'custom.set'
   require 'custom.plugins'
+  require 'custom.functions'
 end
 
 -- The line beneath this is called `modeline`. See `:help modeline`

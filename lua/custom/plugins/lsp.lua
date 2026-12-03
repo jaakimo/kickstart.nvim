@@ -8,7 +8,10 @@ local lspServers = {
   -- clangd = {},
   -- gopls = {},
   pyright = {},
-  jdtls = {},
+  jdtls = {
+    -- jdtls >= 1.63 needs Java 25+; projects can still target older JDKs
+    cmd_env = { JAVA_HOME = vim.fn.expand '~/.sdkman/candidates/java/25-tem' },
+  },
   kotlin_language_server = {},
   terraformls = {},
   marksman = {},
